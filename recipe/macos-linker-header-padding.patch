@@ -1,0 +1,10 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -133,6 +133,7 @@
+ std = "c11"
+ extra-compile-args-linux = ["-O3", "-ffp-contract=off"]
+ extra-compile-args-darwin = ["-O3", "-ffp-contract=off"]
++extra-link-args-darwin = ["-Wl,-headerpad_max_install_names"]
+ extra-compile-args-win32 = ["/O2"]
+ libraries-linux = ["m"]
+ 
