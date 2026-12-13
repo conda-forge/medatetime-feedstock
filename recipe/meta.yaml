@@ -9,6 +9,9 @@ source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: 8c331914cbce3769b44c5209f23fc83b19a104a943b16e90cdc727455066d683
+  patches:
+    # Reserve Mach-O header space for conda-build to add an rpath.
+    - macos-linker-header-padding.patch
 
 build:
   number: 0
